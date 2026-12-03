@@ -9,7 +9,7 @@
 
 A high-concurrency real-time multiplayer quiz engine built with React and WebSockets. Stress-tested to support **500 concurrent players** per room with an average response broadcast latency of **31 milliseconds**.
 
-Live Project: [QuizDeck on Shivam Mahajan Portfolio](https://shivammahajan.com/projects/)
+**Case study:** [QuizDeck backend case study](https://shivammahajan.com/projects/quizdeck/)
 
 ---
 
